@@ -1,3 +1,4 @@
 Welcome to the aire-madrid wiki!
 
-[Pollutants](/javierarce/aire-madrid/wiki/Pollutants)
+- [How are quality index calculated](/javierarce/aire-madrid/wiki/quality-index)
+- [Pollutants](/javierarce/aire-madrid/wiki/Pollutants)
