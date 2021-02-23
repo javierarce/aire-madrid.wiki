@@ -1,3 +1,3 @@
 Welcome to the aire-madrid wiki!
 
-[Pollutants](/pollutants)
+[Pollutants](/javierarce/aire-madrid/wiki/Pollutants)
