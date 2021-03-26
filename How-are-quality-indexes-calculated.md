@@ -6,4 +6,6 @@
 | 14 | Ozono                | 0-80          | 81-120   | 121-180     | 181-240 | 241-600       |
 | 1  | Dióxido de Azufre    | 0-100         | 101-200  | 201-350     | 351-500 | 501-1250      |
 
+The index will reflect the worst level of any of the five pollutants.
+
 [Source for the table](http://www.mambiente.madrid.es/opencms/export/sites/default/calaire/Anexos/indice_ca.pdf)
